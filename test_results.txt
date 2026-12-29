@@ -1,0 +1,19 @@
+test_1_wrong_key (test_agent.VoiceTests.test_1_wrong_key) ... ok
+test_2_no_answer (test_agent.VoiceTests.test_2_no_answer) ... ok
+test_3_contradiction (test_agent.VoiceTests.test_3_contradiction) ... ok
+test_4_vague_time (test_agent.VoiceTests.test_4_vague_time) ... ok
+test_5_full_slot (test_agent.VoiceTests.test_5_full_slot) ... ok
+test_6_burning (test_agent.VoiceTests.test_6_burning) ... ok
+test_7_unknown_cost (test_agent.VoiceTests.test_7_unknown_cost) ... ok
+test_8_opt_out (test_agent.VoiceTests.test_8_opt_out) ... ok
+test_bilingual_confirm (test_agent.VoiceTests.test_bilingual_confirm) ... ok
+test_cancel_waitlist (test_agent.VoiceTests.test_cancel_waitlist) ... ok
+test_critical_hindi (test_agent.VoiceTests.test_critical_hindi) ... ok
+test_injected_failure (test_agent.VoiceTests.test_injected_failure) ... ok
+test_reschedule_success_and_release (test_agent.VoiceTests.test_reschedule_success_and_release) ... ok
+test_unique (test_agent.VoiceTests.test_unique) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 6.652s
+
+OK

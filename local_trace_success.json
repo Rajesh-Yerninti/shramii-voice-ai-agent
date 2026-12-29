@@ -1,0 +1,53 @@
+{
+  "visit_id": "V10",
+  "key": "1",
+  "reply": "Problem: fridge not cooling; Landmark: mock school; Slot: 4-6",
+  "call_status": "confirm_requested",
+  "call_message": "Thank you. Please describe the appliance problem, address landmark and preferred time slot.",
+  "details": {
+    "language": "en",
+    "appliance_problem": "fridge not cooling",
+    "landmark": "mock school",
+    "preferred_slot": "16:00-18:00",
+    "intent": "confirm",
+    "urgent": false,
+    "question": null,
+    "ambiguous_time": false
+  },
+  "faq": null,
+  "action": "CONFIRMED",
+  "reason": "Exact requested slot, problem and landmark verified; technician reserved",
+  "message": "Your visit is confirmed for 16:00-18:00.",
+  "handoff": false,
+  "history": [
+    {
+      "node": "calling",
+      "at": "2026-12-28T21:16:00.722090+05:30",
+      "call_status": "confirm_requested",
+      "call_message": "Thank you. Please describe the appliance problem, address landmark and preferred time slot."
+    },
+    {
+      "node": "detail",
+      "at": "2026-12-28T21:16:01.389407+05:30",
+      "details": {
+        "language": "en",
+        "appliance_problem": "fridge not cooling",
+        "landmark": "mock school",
+        "preferred_slot": "16:00-18:00",
+        "intent": "confirm",
+        "urgent": false,
+        "question": null,
+        "ambiguous_time": false
+      },
+      "faq": null
+    },
+    {
+      "node": "decision",
+      "at": "2026-12-28T21:16:01.390634+05:30",
+      "action": "CONFIRMED",
+      "reason": "Exact requested slot, problem and landmark verified; technician reserved",
+      "message": "Your visit is confirmed for 16:00-18:00.",
+      "handoff": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "error": "Injected model outage for failed-trace demonstration",
+  "note": "Local exception evidence; not a hosted LangSmith trace"
+}
